@@ -1,0 +1,17 @@
+# Python virtual env
+.venv/
+
+# Build and packaging artifacts
+*.egg-info/
+build/
+dist/
+
+# Bytecode/cache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+
+# Generated outputs from topcolor runs
+outputs/
